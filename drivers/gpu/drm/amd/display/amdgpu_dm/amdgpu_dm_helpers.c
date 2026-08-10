@@ -198,6 +198,7 @@ enum dc_edid_status dm_helpers_parse_edid_caps(
 				  AUDIO_INFO_DISPLAY_NAME_SIZE_IN_CHARS);
 
 	edid_caps->edid_hdmi = connector->display_info.is_hdmi;
+	edid_caps->qs_bit = connector->display_info.rgb_quant_range_selectable;
 
 	if (edid_caps->edid_hdmi) {
 		populate_hdmi_info_from_connector(link->dc->config.enable_frl, &connector->display_info.hdmi, edid_caps);
